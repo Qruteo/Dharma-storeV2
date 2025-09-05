@@ -1,0 +1,10 @@
+node_modules/
+vendor/
+client_secret_*.json
+.env
+*.log
+*.sqlite
+.vscode/
+.DS_Store
+*.bak
+*.tmp

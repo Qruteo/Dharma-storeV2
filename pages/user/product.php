@@ -1,0 +1,1 @@
+<div class="px-2 rounded-2xl bg-slate-300 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 py-4 text-center" id="product-card"></div>
